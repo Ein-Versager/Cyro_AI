@@ -2,7 +2,7 @@
 
 ### What is it?
 
-This is a school project, an AI agent created with the help of the Gemini AI for an AI course. The project was built entirely through "vibe-coding."
+This is a school project, an AI agent created with the help of the Gemini AI for an AI course. The project was built entirely through "vibe-coding." This is an archived project, and the packages may require adjustments to suit the current environment.
 
 
 ### What does this do?
